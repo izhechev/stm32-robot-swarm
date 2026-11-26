@@ -1,4 +1,4 @@
-# Robot Swarm
+# STM32 Robot Swarm
 
 A team project using STM32 firmware to control a group of small robots. Each robot uses ultrasonic sensing to avoid obstacles and PID control for movement. An MQTT bridge connects the robots to a Node-RED dashboard.
 
