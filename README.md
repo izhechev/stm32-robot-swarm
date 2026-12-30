@@ -8,3 +8,7 @@ A team project using STM32 firmware to control a group of small robots. Each rob
 - [System report](doc/es_3_fc_system_report.pdf)
 
 The firmware is intended to run on the team's robot hardware.
+
+## Local Wi-Fi setup
+
+Before building the MQTT bridge, copy `code/robot_dashboard_communicator/include/wifi_local.h.example` to `wifi_local.h` in the same folder and enter your network name and password there. Git ignores the local copy.
