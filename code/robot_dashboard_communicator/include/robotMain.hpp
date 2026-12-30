@@ -2,8 +2,9 @@
 #define ROBOT_MAIN_HPP
 
 //network data
-#define MY_NETWORK_SSID "R@mzy"
-#define MY_NETWORK_PASSWORD "yzmar252887!"
+#include "wifi_local.h"
+#define MY_NETWORK_SSID PROJECT_WIFI_SSID
+#define MY_NETWORK_PASSWORD PROJECT_WIFI_PASSWORD
 #define MY_NETWORK_PORT 1883
 #define MY_MQTT_HOST_SERVER "test.mosquitto.org"
 #define MY_ID "SWARM_ROBOT"
